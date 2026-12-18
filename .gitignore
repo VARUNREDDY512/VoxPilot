@@ -1,0 +1,10 @@
+# Never commit these: they hold personal data or are huge
+venv/
+models/
+__pycache__/
+*.pyc
+assistant.log
+apps_cache.json      # list of every app installed on your PC + your Windows username in paths
+config.json          # your shortcuts, folders, n8n webhook URL
+commands.json        # your custom commands/URLs
+lexicon.json         # your voice/pronunciation data

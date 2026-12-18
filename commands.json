@@ -1,0 +1,843 @@
+[
+  {
+    "name": "Open app, folder or website",
+    "enabled": true,
+    "phrases": [
+      "open {target}",
+      "launch {target}",
+      "start {target}",
+      "run {target}",
+      "go to {target}"
+    ],
+    "action": {
+      "type": "open_target"
+    }
+  },
+  {
+    "name": "Close app",
+    "enabled": true,
+    "phrases": [
+      "close {target}",
+      "quit {target}",
+      "kill {target}",
+      "exit {target}"
+    ],
+    "action": {
+      "type": "close_app"
+    }
+  },
+  {
+    "name": "Close window",
+    "enabled": true,
+    "phrases": [
+      "close window",
+      "close this window",
+      "close this"
+    ],
+    "action": {
+      "type": "hotkey",
+      "value": "alt+f4"
+    }
+  },
+  {
+    "name": "Search the web",
+    "enabled": true,
+    "phrases": [
+      "search for {query}",
+      "search {query}",
+      "google {query}",
+      "look up {query}"
+    ],
+    "action": {
+      "type": "url",
+      "value": "https://www.google.com/search?q={query}"
+    },
+    "reply": "Searching for {query}"
+  },
+  {
+    "name": "Search YouTube",
+    "enabled": true,
+    "phrases": [
+      "search youtube for {query}",
+      "youtube search {query}",
+      "play {query} on youtube"
+    ],
+    "action": {
+      "type": "url",
+      "value": "https://www.youtube.com/results?search_query={query}"
+    },
+    "reply": "Searching YouTube for {query}"
+  },
+  {
+    "name": "Search Wikipedia",
+    "enabled": true,
+    "phrases": [
+      "wikipedia {query}",
+      "tell me about {query}"
+    ],
+    "action": {
+      "type": "url",
+      "value": "https://en.wikipedia.org/w/index.php?search={query}"
+    }
+  },
+  {
+    "name": "Weather",
+    "enabled": true,
+    "phrases": [
+      "what's the weather",
+      "weather today",
+      "how is the weather",
+      "what is the weather"
+    ],
+    "action": {
+      "type": "url",
+      "value": "https://www.google.com/search?q=weather+today"
+    },
+    "reply": "Here is the weather"
+  },
+  {
+    "name": "Volume up",
+    "enabled": true,
+    "phrases": [
+      "volume up",
+      "increase volume",
+      "turn it up",
+      "louder",
+      "raise the volume"
+    ],
+    "action": {
+      "type": "system",
+      "value": "volume_up"
+    }
+  },
+  {
+    "name": "Volume down",
+    "enabled": true,
+    "phrases": [
+      "volume down",
+      "decrease volume",
+      "turn it down",
+      "quieter",
+      "lower the volume"
+    ],
+    "action": {
+      "type": "system",
+      "value": "volume_down"
+    }
+  },
+  {
+    "name": "Mute / unmute",
+    "enabled": true,
+    "phrases": [
+      "mute",
+      "unmute",
+      "mute the volume",
+      "toggle mute"
+    ],
+    "action": {
+      "type": "system",
+      "value": "mute"
+    }
+  },
+  {
+    "name": "Set volume",
+    "enabled": true,
+    "phrases": [
+      "set volume to {number}",
+      "volume to {number}",
+      "volume {number}"
+    ],
+    "action": {
+      "type": "system",
+      "value": "set_volume"
+    }
+  },
+  {
+    "name": "Play / pause media",
+    "enabled": true,
+    "phrases": [
+      "pause",
+      "play music",
+      "pause music",
+      "resume music",
+      "play pause",
+      "resume"
+    ],
+    "action": {
+      "type": "system",
+      "value": "play_pause"
+    }
+  },
+  {
+    "name": "Next track",
+    "enabled": true,
+    "phrases": [
+      "next song",
+      "next track",
+      "skip song"
+    ],
+    "action": {
+      "type": "system",
+      "value": "next_track"
+    }
+  },
+  {
+    "name": "Previous track",
+    "enabled": true,
+    "phrases": [
+      "previous song",
+      "previous track",
+      "go back a song"
+    ],
+    "action": {
+      "type": "system",
+      "value": "prev_track"
+    }
+  },
+  {
+    "name": "Take a screenshot",
+    "enabled": true,
+    "phrases": [
+      "take a screenshot",
+      "screenshot",
+      "capture screen"
+    ],
+    "action": {
+      "type": "system",
+      "value": "screenshot"
+    }
+  },
+  {
+    "name": "Lock the computer",
+    "enabled": true,
+    "phrases": [
+      "lock the computer",
+      "lock pc",
+      "lock screen",
+      "lock my computer"
+    ],
+    "action": {
+      "type": "system",
+      "value": "lock"
+    }
+  },
+  {
+    "name": "Put the computer to sleep",
+    "enabled": true,
+    "phrases": [
+      "sleep the computer",
+      "put pc to sleep",
+      "sleep mode"
+    ],
+    "action": {
+      "type": "system",
+      "value": "sleep"
+    },
+    "confirm": true
+  },
+  {
+    "name": "Shut down the computer",
+    "enabled": true,
+    "phrases": [
+      "shut down the computer",
+      "shutdown the computer",
+      "turn off the computer",
+      "shut down pc",
+      "power off"
+    ],
+    "action": {
+      "type": "system",
+      "value": "shutdown"
+    },
+    "confirm": true
+  },
+  {
+    "name": "Restart the computer",
+    "enabled": true,
+    "phrases": [
+      "restart the computer",
+      "reboot the computer",
+      "restart pc",
+      "reboot"
+    ],
+    "action": {
+      "type": "system",
+      "value": "restart"
+    },
+    "confirm": true
+  },
+  {
+    "name": "Cancel shutdown",
+    "enabled": true,
+    "phrases": [
+      "cancel shutdown",
+      "abort shutdown",
+      "cancel restart"
+    ],
+    "action": {
+      "type": "system",
+      "value": "cancel_shutdown"
+    }
+  },
+  {
+    "name": "Empty recycle bin",
+    "enabled": true,
+    "phrases": [
+      "empty recycle bin",
+      "empty the recycle bin",
+      "empty trash"
+    ],
+    "action": {
+      "type": "system",
+      "value": "empty_recycle_bin"
+    },
+    "confirm": true
+  },
+  {
+    "name": "Show desktop",
+    "enabled": true,
+    "phrases": [
+      "show desktop",
+      "minimize all windows",
+      "minimize everything"
+    ],
+    "action": {
+      "type": "hotkey",
+      "value": "win+d"
+    }
+  },
+  {
+    "name": "Minimize window",
+    "enabled": true,
+    "phrases": [
+      "minimize window",
+      "minimize this"
+    ],
+    "action": {
+      "type": "sequence",
+      "value": [
+        {
+          "type": "hotkey",
+          "value": "win+down"
+        },
+        {
+          "type": "hotkey",
+          "value": "win+down"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Maximize window",
+    "enabled": true,
+    "phrases": [
+      "maximize window",
+      "maximize this"
+    ],
+    "action": {
+      "type": "hotkey",
+      "value": "win+up"
+    }
+  },
+  {
+    "name": "Full screen",
+    "enabled": true,
+    "phrases": [
+      "full screen",
+      "fullscreen"
+    ],
+    "action": {
+      "type": "hotkey",
+      "value": "f11"
+    }
+  },
+  {
+    "name": "Switch window",
+    "enabled": true,
+    "phrases": [
+      "switch window",
+      "next window",
+      "switch app"
+    ],
+    "action": {
+      "type": "hotkey",
+      "value": "alt+tab"
+    }
+  },
+  {
+    "name": "Task manager",
+    "enabled": true,
+    "phrases": [
+      "task manager",
+      "show task manager"
+    ],
+    "action": {
+      "type": "hotkey",
+      "value": "ctrl+shift+esc"
+    }
+  },
+  {
+    "name": "Tell the time",
+    "enabled": true,
+    "phrases": [
+      "what time is it",
+      "tell me the time",
+      "what's the time",
+      "what is the time"
+    ],
+    "action": {
+      "type": "system",
+      "value": "time"
+    }
+  },
+  {
+    "name": "Tell the date",
+    "enabled": true,
+    "phrases": [
+      "what is the date",
+      "what's today's date",
+      "what day is it",
+      "today's date"
+    ],
+    "action": {
+      "type": "system",
+      "value": "date"
+    }
+  },
+  {
+    "name": "System status",
+    "enabled": true,
+    "phrases": [
+      "system status",
+      "how is my computer doing",
+      "cpu usage",
+      "how is my pc"
+    ],
+    "action": {
+      "type": "system",
+      "value": "system_status"
+    }
+  },
+  {
+    "name": "Copy",
+    "enabled": true,
+    "phrases": [
+      "copy",
+      "copy this"
+    ],
+    "action": {
+      "type": "hotkey",
+      "value": "ctrl+c"
+    }
+  },
+  {
+    "name": "Paste",
+    "enabled": true,
+    "phrases": [
+      "paste",
+      "paste it"
+    ],
+    "action": {
+      "type": "hotkey",
+      "value": "ctrl+v"
+    }
+  },
+  {
+    "name": "Cut",
+    "enabled": true,
+    "phrases": [
+      "cut",
+      "cut this"
+    ],
+    "action": {
+      "type": "hotkey",
+      "value": "ctrl+x"
+    }
+  },
+  {
+    "name": "Select all",
+    "enabled": true,
+    "phrases": [
+      "select all"
+    ],
+    "action": {
+      "type": "hotkey",
+      "value": "ctrl+a"
+    }
+  },
+  {
+    "name": "Undo",
+    "enabled": true,
+    "phrases": [
+      "undo",
+      "undo that"
+    ],
+    "action": {
+      "type": "hotkey",
+      "value": "ctrl+z"
+    }
+  },
+  {
+    "name": "Redo",
+    "enabled": true,
+    "phrases": [
+      "redo",
+      "redo that"
+    ],
+    "action": {
+      "type": "hotkey",
+      "value": "ctrl+y"
+    }
+  },
+  {
+    "name": "Save",
+    "enabled": true,
+    "phrases": [
+      "save",
+      "save file",
+      "save this"
+    ],
+    "action": {
+      "type": "hotkey",
+      "value": "ctrl+s"
+    }
+  },
+  {
+    "name": "New tab",
+    "enabled": true,
+    "phrases": [
+      "new tab",
+      "open new tab"
+    ],
+    "action": {
+      "type": "hotkey",
+      "value": "ctrl+t"
+    }
+  },
+  {
+    "name": "Close tab",
+    "enabled": true,
+    "phrases": [
+      "close tab",
+      "close this tab"
+    ],
+    "action": {
+      "type": "hotkey",
+      "value": "ctrl+w"
+    }
+  },
+  {
+    "name": "Refresh page",
+    "enabled": true,
+    "phrases": [
+      "refresh",
+      "refresh page",
+      "reload page"
+    ],
+    "action": {
+      "type": "hotkey",
+      "value": "f5"
+    }
+  },
+  {
+    "name": "Go back",
+    "enabled": true,
+    "phrases": [
+      "go back",
+      "back"
+    ],
+    "action": {
+      "type": "hotkey",
+      "value": "alt+left"
+    }
+  },
+  {
+    "name": "Scroll down",
+    "enabled": true,
+    "phrases": [
+      "scroll down",
+      "page down"
+    ],
+    "action": {
+      "type": "system",
+      "value": "scroll_down"
+    }
+  },
+  {
+    "name": "Scroll up",
+    "enabled": true,
+    "phrases": [
+      "scroll up",
+      "page up"
+    ],
+    "action": {
+      "type": "system",
+      "value": "scroll_up"
+    }
+  },
+  {
+    "name": "Click",
+    "enabled": true,
+    "phrases": [
+      "click",
+      "left click",
+      "click here"
+    ],
+    "action": {
+      "type": "system",
+      "value": "click"
+    }
+  },
+  {
+    "name": "Double click",
+    "enabled": true,
+    "phrases": [
+      "double click"
+    ],
+    "action": {
+      "type": "system",
+      "value": "double_click"
+    }
+  },
+  {
+    "name": "Right click",
+    "enabled": true,
+    "phrases": [
+      "right click"
+    ],
+    "action": {
+      "type": "system",
+      "value": "right_click"
+    }
+  },
+  {
+    "name": "Press a key",
+    "enabled": true,
+    "phrases": [
+      "press {key}",
+      "hit {key}"
+    ],
+    "action": {
+      "type": "press_key"
+    }
+  },
+  {
+    "name": "Type text",
+    "enabled": true,
+    "phrases": [
+      "type {text}",
+      "write {text}"
+    ],
+    "action": {
+      "type": "type"
+    }
+  },
+  {
+    "name": "Take a note",
+    "enabled": true,
+    "phrases": [
+      "take a note {text}",
+      "write a note {text}",
+      "note {text}",
+      "remember {text}"
+    ],
+    "action": {
+      "type": "system",
+      "value": "note"
+    }
+  },
+  {
+    "name": "Start dictation",
+    "enabled": true,
+    "phrases": [
+      "start dictation",
+      "dictate",
+      "start typing",
+      "start dictating",
+      "write what i say",
+      "dictation mode"
+    ],
+    "action": {
+      "type": "system",
+      "value": "start_dictation"
+    }
+  },
+  {
+    "name": "Stop listening",
+    "enabled": true,
+    "phrases": [
+      "stop listening",
+      "pause listening",
+      "go to sleep"
+    ],
+    "action": {
+      "type": "system",
+      "value": "stop_listening"
+    }
+  },
+  {
+    "name": "What can you do",
+    "enabled": true,
+    "phrases": [
+      "what can you do",
+      "help",
+      "list commands"
+    ],
+    "action": {
+      "type": "system",
+      "value": "help"
+    }
+  },
+  {
+    "name": "Greeting",
+    "enabled": true,
+    "phrases": [
+      "hello",
+      "hi",
+      "how are you",
+      "good morning"
+    ],
+    "action": {
+      "type": "speak",
+      "value": "Hello! I'm ready to help."
+    }
+  },
+  {
+    "name": "Exit assistant",
+    "enabled": true,
+    "phrases": [
+      "exit assistant",
+      "quit assistant",
+      "close assistant",
+      "shut down assistant"
+    ],
+    "action": {
+      "type": "system",
+      "value": "quit"
+    }
+  },
+  {
+    "name": "EXAMPLE: Work mode (a custom macro)",
+    "enabled": true,
+    "phrases": [
+      "start work mode",
+      "work mode"
+    ],
+    "action": {
+      "type": "sequence",
+      "value": [
+        {
+          "type": "open_target",
+          "value": "chrome"
+        },
+        {
+          "type": "wait",
+          "value": 2
+        },
+        {
+          "type": "open_target",
+          "value": "notepad"
+        }
+      ]
+    },
+    "reply": "Work mode started"
+  },
+  {
+    "name": "Ask n8n (automation)",
+    "enabled": true,
+    "phrases": [
+      "automate {text}",
+      "run workflow {text}",
+      "n8n {text}"
+    ],
+    "action": {
+      "type": "n8n"
+    },
+    "reply": ""
+  },
+  {
+    "name": "Show numbers on screen",
+    "enabled": true,
+    "phrases": [
+      "show numbers",
+      "show number",
+      "number labels",
+      "show numbers on screen",
+      "show the numbers",
+      "numbers on"
+    ],
+    "action": {
+      "type": "system",
+      "value": "show_numbers"
+    }
+  },
+  {
+    "name": "Show names on screen",
+    "enabled": true,
+    "phrases": [
+      "show names",
+      "name labels",
+      "show names on screen"
+    ],
+    "action": {
+      "type": "system",
+      "value": "show_names"
+    }
+  },
+  {
+    "name": "Hide numbers",
+    "enabled": true,
+    "phrases": [
+      "hide numbers",
+      "hide names",
+      "numbers off"
+    ],
+    "action": {
+      "type": "system",
+      "value": "hide_numbers"
+    }
+  },
+  {
+    "name": "Start resume bullet",
+    "enabled": true,
+    "phrases": [
+      "resume bullet",
+      "write a resume bullet",
+      "start resume bullet",
+      "build a resume bullet",
+      "resume helper"
+    ],
+    "action": {
+      "type": "system",
+      "value": "start_resume"
+    }
+  },
+  {
+    "name": "Improve resume bullet",
+    "enabled": true,
+    "phrases": [
+      "improve bullet {text}",
+      "improve this bullet {text}",
+      "rewrite bullet {text}",
+      "resume improve {text}"
+    ],
+    "action": {
+      "type": "system",
+      "value": "improve_bullet"
+    }
+  },
+  {
+    "name": "Resume metric ideas",
+    "enabled": true,
+    "phrases": [
+      "metric ideas",
+      "give me metric ideas",
+      "how do i quantify this",
+      "quantify my work"
+    ],
+    "action": {
+      "type": "system",
+      "value": "metric_ideas"
+    }
+  }
+]

@@ -1,0 +1,195 @@
+{
+  "pronunciations": {
+    "crome": "chrome",
+    "gromo": "chrome",
+    "grome": "chrome",
+    "krome": "chrome",
+    "chrom": "chrome",
+    "note pad": "notepad",
+    "you tube": "youtube",
+    "what's app": "whatsapp",
+    "power point": "powerpoint",
+    "calc": "calculator"
+  },
+  "concepts": {
+    "UP": [
+      "up",
+      "increase",
+      "raise",
+      "boost",
+      "higher",
+      "rise",
+      "crank",
+      "turn up",
+      "pump up",
+      "louder up"
+    ],
+    "DOWN": [
+      "down",
+      "decrease",
+      "lower",
+      "reduce",
+      "drop",
+      "lessen",
+      "turn down",
+      "dim"
+    ],
+    "MUTE": [
+      "mute",
+      "silence",
+      "silent",
+      "shush",
+      "unmute",
+      "quiet"
+    ],
+    "SET": [
+      "set",
+      "change",
+      "adjust"
+    ],
+    "PLAY": [
+      "play",
+      "resume",
+      "continue",
+      "start playing"
+    ],
+    "PAUSE": [
+      "pause",
+      "hold"
+    ],
+    "NEXT": [
+      "next",
+      "skip",
+      "forward"
+    ],
+    "PREVIOUS": [
+      "previous",
+      "back",
+      "last",
+      "rewind"
+    ],
+    "MINIMIZE": [
+      "minimize",
+      "minimise",
+      "shrink",
+      "hide window"
+    ],
+    "MAXIMIZE": [
+      "maximize",
+      "maximise",
+      "enlarge",
+      "expand"
+    ],
+    "SCROLL": [
+      "scroll",
+      "page"
+    ],
+    "LOCK": [
+      "lock",
+      "secure"
+    ],
+    "NEW": [
+      "new",
+      "another",
+      "fresh"
+    ],
+    "CLOSE": [
+      "close",
+      "quit",
+      "exit",
+      "kill",
+      "end"
+    ],
+    "VOLUME": [
+      "volume",
+      "sound",
+      "audio",
+      "loudness",
+      "speaker",
+      "speakers"
+    ],
+    "MEDIA": [
+      "media",
+      "music",
+      "song",
+      "track",
+      "video",
+      "audio track",
+      "playback"
+    ],
+    "SCREENSHOT": [
+      "screenshot",
+      "screen shot",
+      "snapshot",
+      "screen capture"
+    ],
+    "WINDOW": [
+      "window",
+      "app window"
+    ],
+    "TAB": [
+      "tab",
+      "tabs"
+    ],
+    "COMPUTER": [
+      "computer",
+      "pc",
+      "laptop",
+      "machine",
+      "system",
+      "screen"
+    ]
+  },
+  "compound": {
+    "louder": [
+      "UP",
+      "VOLUME"
+    ],
+    "quieter": [
+      "DOWN",
+      "VOLUME"
+    ],
+    "softer": [
+      "DOWN",
+      "VOLUME"
+    ]
+  },
+  "frames": [
+    "UP VOLUME -> Volume up",
+    "DOWN VOLUME -> Volume down",
+    "MUTE VOLUME -> Mute / unmute",
+    "MUTE * -> Mute / unmute",
+    "SET VOLUME -> Set volume",
+    "SCREENSHOT * -> Take a screenshot",
+    "PLAY MEDIA -> Play / pause media",
+    "PAUSE MEDIA -> Play / pause media",
+    "PAUSE * -> Play / pause media",
+    "NEXT MEDIA -> Next track",
+    "PREVIOUS MEDIA -> Previous track",
+    "LOCK COMPUTER -> Lock the computer",
+    "LOCK * -> Lock the computer",
+    "MINIMIZE WINDOW -> Minimize window",
+    "MAXIMIZE WINDOW -> Maximize window",
+    "CLOSE WINDOW -> Close window",
+    "CLOSE TAB -> Close tab",
+    "NEW TAB -> New tab",
+    "SCROLL DOWN -> Scroll down",
+    "SCROLL UP -> Scroll up"
+  ],
+  "indirect": {
+    "too loud": "Volume down",
+    "so loud": "Volume down",
+    "too noisy": "Volume down",
+    "can't hear": "Volume up",
+    "cant hear": "Volume up",
+    "cannot hear": "Volume up",
+    "too quiet": "Volume up",
+    "too low": "Volume up",
+    "barely hear": "Volume up"
+  },
+  "choices": {
+    "anti gravity ide": "antigravity ide",
+    "attic gravity": "antigravity ide"
+  },
+  "terms": []
+}

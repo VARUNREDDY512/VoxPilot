@@ -1,0 +1,14 @@
+faster-whisper
+sounddevice
+numpy
+webrtcvad-wheels
+rapidfuzz
+pyttsx3
+pywin32
+pyautogui
+pyperclip
+pillow
+psutil
+keyboard
+jellyfish
+uiautomation
